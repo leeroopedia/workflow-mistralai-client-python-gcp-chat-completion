@@ -1,0 +1,26 @@
+# Default configuration for Mistral GCP Chat Completion
+#
+# GCP Settings
+gcp:
+  project_id: null        # Required: your GCP project ID (or set GCP_PROJECT_ID env var)
+  region: "europe-west4"  # GCP region where Mistral models are deployed
+
+# Model Settings
+model:
+  name: "mistral-large-2407"  # Mistral model deployed on Vertex AI
+  temperature: 0.7             # Sampling temperature (0.0 - 1.0)
+  top_p: 1.0                  # Nucleus sampling threshold
+  max_tokens: 1024            # Maximum tokens in the response
+
+# Chat Settings
+chat:
+  system_prompt: "You are a helpful assistant."
+  # Preset messages for multi-turn conversations (optional)
+  messages: []
+
+# FIM Settings (Fill-in-the-Middle for code completion)
+fim:
+  model: "codestral-2405"  # FIM-capable model
+  max_tokens: 512
+  temperature: 0.2
+  suffix: null  # Optional suffix for code completion context

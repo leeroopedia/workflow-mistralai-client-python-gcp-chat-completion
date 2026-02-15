@@ -1,0 +1,4 @@
+mistralai-gcp>=1.8.0
+google-auth>=2.31.0,<3.0.0
+pydantic>=2.10.3
+pyyaml>=6.0
